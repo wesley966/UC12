@@ -6,6 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio Pessoal</title>
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="Script.js" defer></script>
 </head>
 
 <body>
@@ -29,11 +35,23 @@
 
     <main>
 <div class="banner-introducao">
+    <div class="cartao" id="cartao">
         <section id="introducao">
-            <h2 class="text">Introdução</h2>
-            <p>Olá! Meu nome é Wesllei e este é o meu portfólio pessoal. Aqui você encontrará informações sobre mim,
+            <h2 id="titulo" class="text">Introdução</h2>
+<input id="novoTexto" type="text" placeholder="Digite um texto">
+
+<button id="alterar">
+    Alterar parágrafo
+</button>
+  <button id="botaoTema">Alterar tema</button>
+
+            <p id="paragrafo">Olá! Meu nome é Wesllei e este é o meu portfólio pessoal. Aqui você encontrará informações sobre mim,
                <br> meus projetos e como entrar em contato.</p>
+                <button id="botaoFonte">Alterar fonte</button>
+                  <button id="diminuirFonte">Diminuir fonte</button>
         </section>
+        </div>
+
 </div>
 <div class="banner-habilidades">
         <section id="habilidades">
@@ -45,7 +63,9 @@
                 <li>HTML/CSS</li>
                 <li>Desenvolvimento de Software</li>
             </ul>
+            
         </section>
+        
 </div>
 <div class="banner-projetos">
         <section id="projetos">
