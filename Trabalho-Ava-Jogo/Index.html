@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poker Texas Hold'em</title>
+    <link rel="stylesheet" href="css/Style.css">
+
+     <script src="Script.js"></script>
+
+
+</head>
+<body>
+
+    <h1>Poker Texas Hold'em</h1>
+
+    <div class="info">
+        <p>Suas fichas: <span id="chipsJogador">1000</span></p>
+        <p>Fichas CPU: <span id="chipsCPU">1000</span></p>
+        <p>Pote: <span id="pote">0</span></p>
+    </div>
+
+    <h2>Adversário</h2>
+    <div id="maoCPU" class="cartas"></div>
+
+    <h2>Mesa</h2>
+    <div id="mesa" class="cartas"></div>
+
+    <h2>Sua mão</h2>
+    <div id="maoJogador" class="cartas"></div>
+
+    <div class="acoes">
+        <button onclick="novaRodada()">Nova Rodada</button>
+        <button onclick="apostar(50)">Apostar 50</button>
+        <button onclick="mostrarResultado()">Revelar Resultado</button>
+    </div>
+
+    <p id="resultado"></p>
+
+   
+</body>
+</html>
