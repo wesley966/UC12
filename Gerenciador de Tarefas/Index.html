@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tarefas</title>
+    
+
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components/botoes.css">
+<link rel="stylesheet" href="css/components/cards.css">
+<link rel="stylesheet" href="css/components/formulario.css">
+    
+    <script src="Script.js" defer></script>
+
+
+
+</head>
+
+<body>
+    <header class="header">
+        <h1 id="titulo">Gerenciador de Tarefas</h1>
+
+        <form id="form-tarefa">
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+            <button type="button" id="adicionar-tarefa">Adicionar Tarefa</button>
+        </form>
+    </header>
+    <main class="main">
+        <div class="bloco-tarefas">
+            <h2 id="titulo-bloco">Bloco de Tarefas</h2>
+            <p>Adicione suas tarefas e organize seu dia!</p>
+
+            <section id="tarefas">
+                <h2 id="titulo-tarefas">Minhas Tarefas</h2>
+                <ul id="lista-tarefas">
+
+
+                </ul>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2024 Gerenciador de Tarefas. Todos os direitos reservados.</p>
+
+</body>
+
+</html>

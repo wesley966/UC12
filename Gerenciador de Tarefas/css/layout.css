@@ -1,0 +1,49 @@
+.header {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    align-items: center;
+    border-radius: 15px 15px 15px 15px;
+    max-width: 100%;
+
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    align-content: center;
+
+}
+
+.bloco-tarefas {
+    border-radius: 15px;
+    width: 60%;
+    height:80%;
+    background-color: black;
+    display: flex;
+    color: white;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    padding: 15px;
+    gap: 10px;
+}
+
+#tarefas {
+    background-color: rgb(49, 48, 48);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+    align-items: center;
+    border-radius: 0px 0px 15px 15px;
+}
