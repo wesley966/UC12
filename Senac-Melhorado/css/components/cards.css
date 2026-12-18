@@ -1,0 +1,18 @@
+.bloco-curso-pag-curso {
+    background-color:#F5F7FA;
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    height: 250px;
+    border-radius: 15px;
+
+}
+
+.item-unidade {
+    background-color: #005CA9;
+    width: 100px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+
+}
